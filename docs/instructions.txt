@@ -1,0 +1,65 @@
+﻿Sistema de Gerenciamento de Biblioteca Pessoal
+
+Por que este projeto?
+
+Abrange conceitos fundamentais sem ser muito complexo
+Permite crescimento gradual em funcionalidades
+Aplicável no mundo real
+Trabalha com diferentes tipos de dados e operações
+
+Funcionalidades por Etapa:
+Etapa 1 - Fundamentos
+
+Criar classes básicas (Livro, Autor, Categoria)
+Implementar propriedades e construtores
+Lista simples de livros em memória
+Operações CRUD básicas (Criar, Ler, Atualizar, Deletar)
+
+Etapa 2 - Conceitos Intermediários
+
+Herança e polimorfismo (diferentes tipos de publicações)
+Interfaces (IEmprestavel, IPesquisavel)
+Enums (StatusLivro, Genero)
+Tratamento de exceções
+Validações de dados
+
+Etapa 3 - Funcionalidades Avançadas
+
+Sistema de empréstimos com controle de data
+Pesquisa e filtros (LINQ)
+Serialização JSON para persistir dados
+Eventos (notificações de vencimento)
+Métodos de extensão
+
+Etapa 4 - Recursos Modernos
+
+Async/await para operações de arquivo
+Pattern Matching
+Records para DTOs
+Nullable reference types
+Generic collections especializadas
+
+Conceitos C# que você aprenderá:
+
+Classes, objetos, herança
+Properties, methods, constructors
+Collections (List, Dictionary)
+LINQ e Lambda expressions
+Exception handling
+File I/O e serialização
+Events e delegates
+Generics
+Interfaces e abstract classes
+
+Estrutura inicial sugerida:
+BibliotecaPessoal/
+├── Models/
+│   ├── Livro.cs
+│   ├── Autor.cs
+│   └── Usuario.cs
+├── Services/
+│   ├── BibliotecaService.cs
+│   └── EmprestimoService.cs
+├── Data/
+│   └── RepositorioLivros.cs
+└── Program.cs
